@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.advikbhaiya.app",
+        "sha256_cert_fingerprints": ["E9:98:34:9B:DC:AF:30:9C:A8:99:25:B1:E2:31:4A:0D:E3:18:E5:59:F4:07:78:2C:97:91:8C:8B:E6:13:5E:7A"]
+      }
+    }]
